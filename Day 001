@@ -1,0 +1,36 @@
+Q1 Write a program to input two numbers and display their sum.
+  
+  #include<stdio.h>
+  int main(){
+  int a,b,sum;
+  printf(" Enter a number1:");
+  scanf("%d",&a);
+  printf("Enter a number2:");
+  scanf("%d",&b);
+  sum= a+b;
+  printf("the sum of two numbers a and b is :%d\n",sum);
+  return 0;
+}
+
+
+
+
+Q2 Write a program to input two numbers and display their sum, difference, product, and quotient.
+  
+  #include<stdio.h>
+  int main(){
+  int a,b, sum, difference, product, quotient;
+  printf(" Enter a number1:");
+  scanf("%d",&a);
+  printf("Enter a number2:");
+  scanf("%d",&b);
+  sum= a+b;
+  difference= a-b;
+  product = a*b;
+  quotient= a/b;
+  printf("the sum of two numbers a and b is :%d\n",sum);
+   printf("the difference of two numbers a and b is :%d\n",difference);
+   printf("the product of two numbers a and b is :%d\n",product);
+   printf("the quotient of two numbers a and b is :%d\n",quotient);
+  return 0;
+}
