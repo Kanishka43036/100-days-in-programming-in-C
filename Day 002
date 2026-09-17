@@ -1,0 +1,28 @@
+Q3 Write a program to calculate the area and perimeter of a rectangle given its length and breadth.
+
+#include<stdio.h>
+  int main(){
+  int length, breath,perimeter;
+  printf(" Enter a number1:");
+  scanf("%d",&length);
+  printf("Enter a number2:");
+  scanf("%d",&breath);
+  perimeter =2*(length+breath);
+  printf("the perimeter of two numbers a and b is :%d\n",perimeter);
+  return 0;
+  }
+
+
+Q4 Write a program to calculate the area and circumference of a circle given its radius.
+
+ #include<stdio.h>
+  int main(){
+  int radius,area, circumference;
+  printf(" Enter radius:");
+  scanf("%d",&radius);
+  area= 3.14*radius*radius;
+  circumference= 2*3.14*radius;
+  printf("the area of circle is :%d\n",area);
+  printf("the circumference of circle :%d\n",circumference);
+  return 0;
+  }
