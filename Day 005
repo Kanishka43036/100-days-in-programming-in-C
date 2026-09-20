@@ -1,0 +1,41 @@
+Q9 Write a program to calculate simple and compound interest for given principal, rate, and time.
+#include <stdio.h>
+#include <math.h>
+
+int main()
+{
+    float P, R, T;
+    float SI, CI, amount;
+
+    scanf("%f %f %f", &P, &R, &T);
+
+    SI = (P * R * T) / 100;
+
+    amount = P * pow((1 + R / 100), T);
+    CI = amount - P;
+
+    printf("Simple Interest=%.0f, Compound Interest=%.2f", SI, CI);
+
+    return 0;
+}
+
+Q10 Write a program to input time in seconds and convert it to hours:minutes:seconds format.
+
+#include <stdio.h>
+
+int main()
+{
+    int totalSeconds, hours, minutes, seconds;
+
+    scanf("%d", &totalSeconds);
+
+    hours = totalSeconds / 3600;
+    totalSeconds = totalSeconds % 3600;
+
+    minutes = totalSeconds / 60;
+    seconds = totalSeconds % 60;
+
+    printf("%d:%d:%d", hours, minutes, seconds);
+
+    return 0;
+}
