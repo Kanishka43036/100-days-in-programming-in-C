@@ -1,0 +1,64 @@
+Q25. Basic Calculator
+
+Question: Write a program to implement a basic calculator using switch-case for +, -, *, /, %.
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+    char op;
+
+    scanf("%d %d %c", &a, &b, &op);
+
+    switch(op)
+    {
+        case '+':
+            printf("%d", a + b);
+            break;
+
+        case '-':
+            printf("%d", a - b);
+            break;
+
+        case '*':
+            printf("%d", a * b);
+            break;
+
+        case '/':
+            printf("%d", a / b);
+            break;
+
+        case '%':
+            printf("%d", a % b);
+            break;
+
+        default:
+            printf("Invalid operator");
+    }
+
+    return 0;
+}
+
+The file's sample inputs include 4 2 + → 6, 10 3 % → 1, and 15 5 / → 3.
+
+Loops
+Q26. Print Numbers from 1 to n
+
+Question: Write a program to print numbers from 1 to n.
+
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+
+    scanf("%d", &n);
+
+    for(i = 1; i <= n; i++)
+    {
+        printf("%d ", i);
+    }
+
+    return 0;
+}
