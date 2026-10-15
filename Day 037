@@ -1,0 +1,80 @@
+Q 73 Find the sum of each row of a matrix and store those sums in another array.
+#include <stdio.h>
+
+int main() {
+    int matrix[10][10];
+    int rowSum[10];
+    int rows, cols;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &rows);
+
+    printf("Enter number of columns: ");
+    scanf("%d", &cols);
+
+    printf("Enter matrix elements:\n");
+
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < cols; j++) {
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Find sum of each row
+    for (int i = 0; i < rows; i++) {
+        rowSum[i] = 0;
+
+        for (int j = 0; j < cols; j++) {
+            rowSum[i] = rowSum[i] + matrix[i][j];
+        }
+    }
+
+    printf("Sum of each row:\n");
+
+    for (int i = 0; i < rows; i++) {
+        printf("%d ", rowSum[i]);
+    }
+
+    return 0;
+}
+
+Q74 Find the transpose of a matrix.
+#include <stdio.h>
+
+int main() {
+    int matrix[10][10];
+    int transpose[10][10];
+    int rows, cols;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &rows);
+
+    printf("Enter number of columns: ");
+    scanf("%d", &cols);
+
+    printf("Enter matrix elements:\n");
+
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < cols; j++) {
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Find transpose
+    for (int i = 0; i < rows; i++) {
+        for (int j = 0; j < cols; j++) {
+            transpose[j][i] = matrix[i][j];
+        }
+    }
+
+    printf("Transpose of matrix:\n");
+
+    for (int i = 0; i < cols; i++) {
+        for (int j = 0; j < rows; j++) {
+            printf("%d ", transpose[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
