@@ -1,0 +1,60 @@
+Q85 Reverse a string.
+
+#include <stdio.h>
+
+int main() {
+    char str[100];
+    int length = 0;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    // Find length manually
+    while (str[length] != '\0' && str[length] != '\n') {
+        length++;
+    }
+
+    printf("Reversed string: ");
+
+    // Print from last character to first
+    for (int i = length - 1; i >= 0; i--) {
+        printf("%c", str[i]);
+    }
+
+    printf("\n");
+
+    return 0;
+}
+
+Q86 Check if a string is a palindrome.
+
+#include <stdio.h>
+
+int main() {
+    char str[100];
+    int length = 0;
+    int palindrome = 1;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    // Find length manually
+    while (str[length] != '\0' && str[length] != '\n') {
+        length++;
+    }
+
+    // Compare characters from both ends
+    for (int i = 0; i < length / 2; i++) {
+        if (str[i] != str[length - 1 - i]) {
+            palindrome = 0;
+            break;
+        }
+    }
+
+    if (palindrome == 1)
+        printf("Palindrome\n");
+    else
+        printf("Not Palindrome\n");
+
+    return 0;
+}
