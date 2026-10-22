@@ -1,0 +1,73 @@
+Q95 Check if one string is a rotation of another.#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char str1[100], str2[100];
+    char combined[200];
+    int len1 = 0, len2 = 0;
+
+    printf("Enter first string: ");
+    fgets(str1, sizeof(str1), stdin);
+
+    printf("Enter second string: ");
+    fgets(str2, sizeof(str2), stdin);
+
+    // Remove newline characters
+    str1[strcspn(str1, "\n")] = '\0';
+    str2[strcspn(str2, "\n")] = '\0';
+
+    len1 = strlen(str1);
+    len2 = strlen(str2);
+
+    if (len1 != len2) {
+        printf("Not a rotation\n");
+        return 0;
+    }
+
+    // Create str1 + str1
+    strcpy(combined, str1);
+    strcat(combined, str1);
+
+    if (strstr(combined, str2) != NULL)
+        printf("Rotation\n");
+    else
+        printf("Not a rotation\n");
+
+    return 0;
+}
+
+Q96 Reverse each word in a sentence without changing the word order.
+#include <stdio.h>
+
+int main() {
+    char str[200];
+    int start = 0, end;
+
+    printf("Enter a sentence: ");
+    fgets(str, sizeof(str), stdin);
+
+    for (int i = 0; ; i++) {
+
+        if (str[i] == ' ' || str[i] == '\n' || str[i] == '\0') {
+
+            end = i - 1;
+
+            // Print current word in reverse
+            for (int j = end; j >= start; j--) {
+                printf("%c", str[j]);
+            }
+
+            if (str[i] == ' ') {
+                printf(" ");
+                start = i + 1;
+            }
+            else {
+                break;
+            }
+        }
+    }
+
+    printf("\n");
+
+    return 0;
+}
